@@ -1,0 +1,217 @@
+/* ==========================================================================
+   225120 ระเบียบวิธีการเขียนโปรแกรม — สไตล์หนังสือเรียนออนไลน์
+   มหาวิทยาลัยพะเยา · สาขาวิชาวิทยาการคอมพิวเตอร์
+   ========================================================================== */
+
+:root {
+  --up-blue: #0b3d5c;
+  --up-gold: #f4a300;
+  --up-teal: #1b7f79;
+  --up-light: #f6f9fb;
+  --up-border: #d8e3ea;
+}
+
+body {
+  font-family: "Noto Sans Thai", "IBM Plex Sans Thai", "Sarabun", "Leelawadee UI",
+    "Tahoma", sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #1f2d38;
+}
+
+/* ---------- โครงหน้า ---------- */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.sidebar-title {
+  font-weight: 700;
+  color: var(--up-blue);
+}
+
+main.content {
+  max-width: 960px;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Noto Sans Thai", "IBM Plex Sans Thai", "Sarabun", sans-serif;
+  font-weight: 700;
+  color: var(--up-blue);
+  line-height: 1.5;
+}
+
+h1.title {
+  font-size: 2.1rem;
+  border-bottom: 4px solid var(--up-gold);
+  padding-bottom: 0.35rem;
+}
+
+h2 {
+  margin-top: 2.2rem;
+  border-left: 6px solid var(--up-gold);
+  padding-left: 0.6rem;
+}
+
+h3 {
+  color: var(--up-teal);
+  margin-top: 1.6rem;
+}
+
+/* ---------- ช่องเรียนรู้ (callout) ---------- */
+div.callout {
+  border-radius: 8px;
+  border-left: 6px solid var(--up-teal);
+  background: var(--up-light);
+  padding: 0.6rem 1rem;
+  margin: 1.2rem 0;
+}
+
+div.callout > .callout-header {
+  font-weight: 700;
+  color: var(--up-teal);
+}
+
+div.callout.callout-important {
+  border-left-color: #c0392b;
+  background: #fdf1ef;
+}
+
+div.callout.callout-important > .callout-header {
+  color: #c0392b;
+}
+
+div.callout.callout-warning {
+  border-left-color: var(--up-gold);
+  background: #fff8e8;
+}
+
+div.callout.callout-warning > .callout-header {
+  color: #a06d00;
+}
+
+/* ---------- กล่องโค้ด ---------- */
+div.cell.sourceCode {
+  border: 1px solid var(--up-border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+div.cell.sourceCode pre {
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+pre.sourceCode {
+  background-color: #fbfdff;
+}
+
+code {
+  font-family: "Cascadia Mono", "JetBrains Mono", "Consolas", monospace;
+}
+
+code.sourceCode > span {
+  font-size: 0.92rem;
+}
+
+/* ---------- ตาราง ---------- */
+table {
+  font-size: 0.94rem;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+table thead {
+  background: var(--up-blue);
+  color: #fff;
+}
+
+table thead th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+}
+
+table tbody td {
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--up-border);
+}
+
+table tbody tr:nth-child(even) {
+  background: var(--up-light);
+}
+
+/* ---------- ปุ่ม Colab ---------- */
+a.colab-btn,
+.btn-colab {
+  display: inline-block;
+  background: #f4a300;
+  color: #1f2d38;
+  font-weight: 700;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0.25rem 0.4rem 0.25rem 0;
+  border: 1px solid #d98f00;
+}
+
+a.colab-btn:hover {
+  background: #ffc043;
+  color: #1f2d38;
+}
+
+.colab-note {
+  border: 2px dashed var(--up-gold);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  background: #fffdf6;
+  margin: 1rem 0;
+}
+
+/* ---------- เป้าหมายการเรียนรู้ ---------- */
+.learning-objectives {
+  background: #eef6f8;
+  border: 1px solid var(--up-border);
+  border-radius: 8px;
+  padding: 0.8rem 1.2rem;
+}
+
+.learning-objectives ul {
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- เกณฑ์การตรวจรับ ---------- */
+.rubric {
+  border: 1px solid var(--up-border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 1rem 0;
+  font-size: 0.94rem;
+}
+
+.rubric > .rubric-title {
+  background: var(--up-teal);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.5rem 0.9rem;
+}
+
+/* ---------- ภาษาไทยในตาราง ---------- */
+th, td {
+  vertical-align: top;
+}
+
+/* ---------- โหมดมืด ---------- */
+.quarto-dark body,
+body.quarto-dark {
+  background-color: #10202b;
+}
+
+.quarto-dark h1, .quarto-dark h2, .quarto-dark h3 {
+  color: #8fd3ff;
+}
+
+.quarto-dark div.callout {
+  background: #16303f;
+}

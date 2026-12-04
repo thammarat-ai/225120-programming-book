@@ -1,0 +1,63 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - data/*
+    - static/*
+
+book:
+  title: "225120 ระเบียบวิธีการเขียนโปรแกรม"
+  subtitle: "หนังสือเรียนออนไลน์ แบบ Interactive ด้วย Python"
+  description: >
+    หนังสือเรียนออนไลน์ที่เปิดใช้งานได้ทั้งบนเว็บไซต์ (Quarto Book) และ
+    Google Colab สำหรับนิสิตรายวิชา 225120 สาขาวิชาวิทยาการคอมพิวเตอร์
+    มหาวิทยาลัยพะเยา
+  author: "อาจารย์กิ๊ก"
+  date: "2026-12-04"
+  date-format: "D MMMM YYYY"
+  site-url: "https://thammarat-ai.github.io/225120-programming-book/"
+  repo-url: "https://github.com/thammarat-ai/225120-programming-book"
+  repo-actions: [edit, issue, source]
+  repo-branch: "main"
+  search: true
+  page-navigation: true
+  sidebar:
+    style: docked
+    background: light
+    border: true
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - chapters/ch01-intro-python.ipynb
+    - chapters/ch02-selection.ipynb
+    - chapters/ch03-iteration.ipynb
+    - chapters/ch04-functions.ipynb
+    - chapters/ch05-data-struct.ipynb
+
+execute:
+  ipynb: true
+  echo: true
+  warning: false
+  error: false
+  freeze: false
+  cache: false
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: false
+    code-overflow: wrap
+    code-tools: true
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    mermaid:
+      theme: default
+
+jupyter: python3

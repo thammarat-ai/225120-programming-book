@@ -1,0 +1,7 @@
+title-block-banner: "#0b3d5c"
+title-block-banner-color: "#f4a300"
+format:
+  html:
+    code-overflow: wrap
+  pdf:
+    documentclass: scrreprt

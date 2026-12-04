@@ -1,0 +1,72 @@
+name: Publish Quarto Book
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: ตรวจสอบโค้ดในบทเรียน
+    runs-on: ubuntu-latest
+    steps:
+      - name: ดึงซอร์สโค้ด
+        uses: actions/checkout@v4
+
+      - name: ติดตั้ง Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: ติดตั้ง Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.11.9"
+
+      - name: ติดตั้ง Jupyter
+        run: pip install --quiet jupyter nbformat nbclient ipykernel
+
+      - name: เรนเดอร์หนังสือทั้งเล่ม (ตรวจว่าโค้ดทุกบทรันผ่าน)
+        run: quarto render --to html
+
+  publish:
+    name: เผยแพร่เว็บไซต์
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: ดึงซอร์สโค้ด
+        uses: actions/checkout@v4
+
+      - name: ติดตั้ง Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: ติดตั้ง Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.11.9"
+
+      - name: ติดตั้ง Jupyter
+        run: pip install --quiet jupyter nbformat nbclient ipykernel
+
+      - name: เรนเดอร์และเผยแพร่
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          render-format: html
