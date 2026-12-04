@@ -32,6 +32,7 @@ book:
     - chapters/w01-computer-process.ipynb
     - chapters/w02-analysis-flowchart.ipynb
     - chapters/w03-python-setup.ipynb
+    - chapters/w04-variables-data-types.ipynb
 
 execute:
   ipynb: true
