@@ -31,6 +31,7 @@ book:
     - index.qmd
     - chapters/w01-computer-process.ipynb
     - chapters/w02-analysis-flowchart.ipynb
+    - chapters/w03-python-setup.ipynb
 
 execute:
   ipynb: true
