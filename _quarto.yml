@@ -4,6 +4,7 @@ project:
   resources:
     - data/*
     - static/*
+    - styles.css
 
 book:
   title: "225120 ระเบียบวิธีการเขียนโปรแกรม"
@@ -47,7 +48,6 @@ format:
     theme:
       light: cosmo
       dark: darkly
-    css: styles.css
     toc: true
     toc-depth: 3
     number-sections: true
@@ -57,6 +57,10 @@ format:
     anchor-sections: true
     smooth-scroll: true
     link-external-newwindow: true
+    include-in-header:
+      text: |
+        <!-- แก้ไขโหมดมืด + เพิ่ม v=3 เพื่อบังคับให้เบราว์เซอร์โหลดไฟล์ CSS ชุดใหม่ -->
+        <link rel="stylesheet" href="styles.css?v=3">
     mermaid:
       theme: default
 
