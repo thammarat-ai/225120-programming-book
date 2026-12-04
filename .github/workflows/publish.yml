@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: book-${{ github.ref }}
@@ -38,35 +38,28 @@ jobs:
       - name: เรนเดอร์หนังสือทั้งเล่ม (ตรวจว่าโค้ดทุกบทรันผ่าน)
         run: quarto render --to html
 
+      - name: อัปโหลดเว็บไซต์ (artifact)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _book
+
   publish:
     name: เผยแพร่เว็บไซต์
     needs: validate
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: ดึงซอร์สโค้ด
-        uses: actions/checkout@v4
-
-      - name: ติดตั้ง Python
-        uses: actions/setup-python@v5
+      - name: ดาวน์โหลดเว็บไซต์ (artifact)
+        uses: actions/download-pages-artifact@v3
         with:
-          python-version: "3.11"
+          path: _book
 
-      - name: ติดตั้ง Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          version: "1.11.9"
-
-      - name: ติดตั้ง Jupyter
-        run: pip install --quiet jupyter nbformat nbclient ipykernel
-
-      - name: เรนเดอร์และเผยแพร่
-        uses: quarto-dev/quarto-actions/publish@v2
-        with:
-          render-format: html
+      - name: เผยแพร่ขึ้น GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
