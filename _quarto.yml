@@ -30,6 +30,7 @@ book:
   chapters:
     - index.qmd
     - chapters/w01-computer-process.ipynb
+    - chapters/w02-analysis-flowchart.ipynb
 
 execute:
   ipynb: true
