@@ -29,11 +29,7 @@ book:
     collapse-level: 1
   chapters:
     - index.qmd
-    - chapters/ch01-intro-python.ipynb
-    - chapters/ch02-selection.ipynb
-    - chapters/ch03-iteration.ipynb
-    - chapters/ch04-functions.ipynb
-    - chapters/ch05-data-struct.ipynb
+    - chapters/w01-computer-process.ipynb
 
 execute:
   ipynb: true

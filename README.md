@@ -8,16 +8,17 @@
 
 ---
 
-## 📚 สารบัญ
+## 📚 สารบัญ (เรียงตามสัปดาห์ของวิชา)
 
-| บท | หัวข้อ | เนื้อหาหลัก |
-|:--:|:--|:--|
-| 1 | [แนะนำ Python และการเขียนโปรแกรม](chapters/ch01-intro-python.ipynb) | ตัวแปร · ชนิดข้อมูล · input/output · f-string |
-| 2 | [การตัดสินใจ](chapters/ch02-selection.ipynb) | if/elif/else · ตรรกะบูล · จำแนก LULC จาก NDVI |
-| 3 | [การทำซ้ำ](chapters/ch03-iteration.ipynb) | for/while · range · break/continue · วงซ้ำซ้อน |
-| 4 | [ฟังก์ชัน](chapters/ch04-functions.ipynb) | def/return · พารามิเตอร์ · scope · docstring · assert |
-| 5 | [โครงสร้างข้อมูล](chapters/ch05-data-struct.ipynb) | list · tuple · dict · set · slicing · comprehension |
+| สัปดาห์ | หัวข้อ | เนื้อหาหลัก | สถานะ |
+|:--:|:--|:--|:--|
+| **W1** | [กระบวนการทำงานของคอมพิวเตอร์ และทำไมต้องใช้ Python](chapters/w01-computer-process.ipynb) | 5-stage process · ผัง IPO · interpreter vs compiler · โปรแกรมแรก 2 โปรแกรม | ✅ |
+| W2 | การวิเคราะห์ปัญหาและผังงาน | Problem Analysis · Flowchart | 🔜 |
+| W3 | ติดตั้งเครื่องมือ Python | Conda · VS Code · Jupyter | 🔜 |
+| W4 | ตัวแปรและชนิดข้อมูล | Variables · Data Types | 🔜 |
+| W5 | ตัวดำเนินการและนิพจน์ | Operators · Expressions | 🔜 |
 
+บทที่ยังไม่ถึงสัปดาห์นั้นอยู่ใน `chapters/_future/` (ยังไม่เผยแพร่)
 ตัวอย่างทั้งหมดใช้ข้อมูลภาคเหนือ — พะเยา เชียงใหม่ เชียงราย ลำปาง แพร่ น่าน
 
 ---
@@ -62,11 +63,8 @@ quarto preview
 │   └── workflows/
 │       └── publish.yml  # เรนเดอร์ + เผยแพร่ GitHub Pages (ตรวจโค้ดทุกบท)
 └── chapters/
-    ├── ch01-intro-python.ipynb
-    ├── ch02-selection.ipynb
-    ├── ch03-iteration.ipynb
-    ├── ch04-functions.ipynb
-    └── ch05-data-struct.ipynb
+    ├── w01-computer-process.ipynb
+    └── _future/           # บทที่ยังไม่ถึงสัปดาห์นั้น (ยังไม่เผยแพร่)
 ```
 
 ---
