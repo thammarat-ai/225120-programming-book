@@ -63,6 +63,7 @@ lang: th
 | **W2** | ศ 13 พ.ย. 69 | การวิเคราะห์ปัญหาและผังงาน (Problem Analysis & Flowchart) | ✅ [เปิดบท](chapters/w02-analysis-flowchart.ipynb) |
 | **W3** | ศ 20 พ.ย. 69 | ติดตั้งเครื่องมือ Python (Conda / VS Code / Jupyter) | ✅ [เปิดบท](chapters/w03-python-setup.ipynb) |
 | **W4** | ศ 27 พ.ย. 69 | ตัวแปรและชนิดข้อมูล (Variables & Data Types) | ✅ [เปิดบท](chapters/w04-variables-data-types.ipynb) |
+| **W5** | ศ 4 ธ.ค. 69 | ตัวดำเนินการและนิพจน์ (Operators & Expressions) | 🔜 รอตรวจก่อนเผยแพร่ |
 | **W3** | ศ 20 พ.ย. 69 | ติดตั้งเครื่องมือ Python (Conda / VS Code / Jupyter) | 🔜 กำลังจัดทำ |
 | **W4** | ศ 27 พ.ย. 69 | ตัวแปรและชนิดข้อมูล (Variables & Data Types) | 🔜 กำลังจัดทำ |
 | **W5** | ศ 4 ธ.ค. 69 | ตัวดำเนินการและนิพจน์ (Operators & Expressions) | 🔜 กำลังจัดทำ |
