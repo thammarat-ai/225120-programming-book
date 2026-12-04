@@ -203,15 +203,95 @@ th, td {
 }
 
 /* ---------- โหมดมืด ---------- */
-.quarto-dark body,
-body.quarto-dark {
-  background-color: #10202b;
+body.quarto-dark,
+.quarto-dark body {
+  background-color: #10202b !important;
+  color: #e3ecf2 !important;
 }
 
-.quarto-dark h1, .quarto-dark h2, .quarto-dark h3 {
-  color: #8fd3ff;
+.quarto-dark h1,
+.quarto-dark h2,
+.quarto-dark h3,
+.quarto-dark h4,
+body.quarto-dark h1,
+body.quarto-dark h2,
+body.quarto-dark h3,
+body.quarto-dark h4 {
+  color: #8fd3ff !important;
 }
 
-.quarto-dark div.callout {
+.quarto-dark h2,
+body.quarto-dark h2 {
+  border-left-color: var(--up-gold);
+}
+
+.quarto-dark div.callout,
+body.quarto-dark div.callout {
+  background: #16303f !important;
+  color: #e3ecf2;
+}
+
+.quarto-dark div.callout > .callout-header,
+body.quarto-dark div.callout > .callout-header {
+  color: #7fd6c9;
+}
+
+.quarto-dark div.callout.callout-important,
+body.quarto-dark div.callout.callout-important {
+  background: #3a1f1f !important;
+}
+
+.quarto-dark div.callout.callout-warning,
+body.quarto-dark div.callout.callout-warning {
+  background: #3a2f14 !important;
+}
+
+.quarto-dark pre.sourceCode,
+.quarto-dark div.cell.sourceCode pre,
+body.quarto-dark pre.sourceCode,
+body.quarto-dark div.cell.sourceCode pre {
+  background-color: #16232e !important;
+  color: #dfe8ee;
+}
+
+.quarto-dark code,
+body.quarto-dark code {
+  color: #ffd48a;
+}
+
+.quarto-dark table tbody td,
+body.quarto-dark table tbody td {
+  border-color: #2b4756;
+}
+
+.quarto-dark table tbody tr:nth-child(even),
+body.quarto-dark table tbody tr:nth-child(even) {
+  background: #14252f;
+}
+
+.quarto-dark .colab-note,
+body.quarto-dark .colab-note {
+  background: #1b2c38;
+  border-color: var(--up-gold);
+}
+
+.quarto-dark .learning-objectives,
+body.quarto-dark .learning-objectives {
   background: #16303f;
+  border-color: #2b4756;
+}
+
+.quarto-dark .rubric,
+body.quarto-dark .rubric {
+  border-color: #2b4756;
+}
+
+.quarto-dark a,
+body.quarto-dark a {
+  color: #7fd6c9;
+}
+
+.quarto-dark a.colab-btn,
+body.quarto-dark a.colab-btn {
+  color: #1f2d38;
 }
