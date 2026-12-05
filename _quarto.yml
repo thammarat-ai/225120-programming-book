@@ -36,6 +36,7 @@ book:
     - chapters/w05-operators-expressions.ipynb
     - chapters/w06-io-strings.ipynb
     - chapters/w07-midterm-review.ipynb
+    - chapters/w08-conditional.ipynb
 
 execute:
   ipynb: true
