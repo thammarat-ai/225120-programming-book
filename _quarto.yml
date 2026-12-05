@@ -34,6 +34,8 @@ book:
     - chapters/w03-python-setup.ipynb
     - chapters/w04-variables-data-types.ipynb
     - chapters/w05-operators-expressions.ipynb
+    - chapters/w06-io-strings.ipynb
+    - chapters/w07-midterm-review.ipynb
 
 execute:
   ipynb: true
