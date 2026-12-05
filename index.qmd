@@ -70,9 +70,10 @@ lang: th
 | **W9** | ศ 15 ม.ค. 70 | วงซ้ำ (Loops · for / while) | ✅ [เปิดบท](chapters/w09-loops.ipynb) |
 | **W10** | ศ 22 ม.ค. 70 | โครงสร้างข้อมูล (Data Structures · list/tuple/dict/set) | ✅ [เปิดบท](chapters/w10-data-structures.ipynb) |
 | **W11** | ศ 29 ม.ค. 70 | ฟังก์ชันและคลาส (Functions & Classes · def/return · scope · lambda · class · inheritance) | ✅ [เปิดบท](chapters/w11-functions-classes.ipynb) |
+| **W12** | ศ 5 ก.พ. 70 | ไฟล์และแพนด้า (Files & Pandas · open/with · CSV · DataFrame · groupby · merge) | ✅ [เปิดบท](chapters/w12-files-pandas.ipynb) |
 
-> 📌 บทที่ 12–15 จะเพิ่มตามลำดับคาบเรียนจริง (ไฟล์+Pandas · NumPy+Raster · GeoPandas เชิงพื้นที่ · โครงการปลายทาง BYOP)
-> บทที่ 11 เผยแพร่แล้ว · บทที่ 12–15 ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
+> 📌 บทที่ 13–15 จะเพิ่มตามลำดับคาบเรียนจริง (NumPy+Raster · GeoPandas เชิงพื้นที่ · โครงการปลายทาง BYOP)
+> บทที่ 11–12 เผยแพร่แล้ว · บทที่ 13–15 ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
 
 ### แล็บประจำสัปดาห์
 
@@ -89,6 +90,7 @@ lang: th
 | **W9** | Top-3 จังหวัด — วนรับ 5 จังหวัดด้วย `for` → กรอง → `sort` → พิมพ์ 3 อันดับด้วย `enumerate` | `w09_<รหัสนิสิต>.py` + ตัวอย่าง input/output |
 | **W10** | Province manager — list of dict · คำนวณ density · filter/sort · หาภาคที่พบมากสุด (Counter) | `w10_<รหัสนิสิต>.py` + ตัวอย่าง input/output |
 | **W11** | คลาส `Province` + Inheritance — `density()` · `classify()` · `__str__()` · เรียง/กรองด้วย `lambda` · **bonus** คลาสลูก `RiceProvince` | `w11_<รหัสนิสิต>.py` + ตัวอย่าง output |
+| **W12** | Province DataFrame — `read_csv` · `paddy_density` · `groupby` · filter/sort · `merge` · save `result.csv` · **Lab Exam 10 คะแนน** | `w12_<รหัสนิสิต>.py` + ภาพ `df.head()` |
 
 ## ผลการเรียนรู้ระดับรายวิชา (CLO)
 

@@ -33,7 +33,7 @@ jobs:
           version: "1.11.9"
 
       - name: ติดตั้ง Jupyter
-        run: pip install --quiet jupyter nbformat nbclient ipykernel
+        run: pip install --quiet jupyter nbformat nbclient ipykernel pandas openpyxl
 
       - name: เรนเดอร์หนังสือทั้งเล่ม (ตรวจว่าโค้ดทุกบทรันผ่าน)
         run: quarto render --to html

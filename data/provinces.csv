@@ -1,0 +1,78 @@
+﻿province_th,province_en,region,capital_th,capital_en,iso_code,area_sqkm,population,density,paddy_sqkm
+กรุงเทพมหานคร,Bangkok,C,กรุงเทพมหานคร,Bangkok,TH-10,1564,5456000,3488,300
+อำนาจเจริญ,Amnat Charoen,NE,อำนาจเจริญ,Amnat Charoen,TH-37,3290,372000,113,684
+อ่างทอง,Ang Thong,C,อ่างทอง,Ang Thong,TH-15,950,269000,283,173
+บึงกาฬ,Bueng Kan,NE,บึงกาฬ,Bueng Kan,TH-38,4003,419000,105,1218
+บุรีรัมย์,Buriram,NE,บุรีรัมย์,Buriram,TH-31,10080,1566000,155,3826
+ฉะเชิงเทรา,Chachoengsao,E,ฉะเชิงเทรา,Chachoengsao,TH-24,5169,733000,142,204
+ชัยนาท,Chai Nat,N,ชัยนาท,Chai Nat,TH-18,2506,314000,131,799
+ชัยภูมิ,Chaiyaphum,NE,ชัยภูมิ,Chaiyaphum,TH-36,12698,1106000,88,4589
+จันทบุรี,Chanthaburi,E,จันทบุรี,Chanthaburi,TH-22,6415,536000,83,324
+เชียงใหม่,Chiang Mai,N,เชียงใหม่,Chiang Mai,TH-50,22311,1799000,79,3976
+เชียงราย,Chiang Rai,N,เชียงราย,Chiang Rai,TH-57,11503,1298000,112,3745
+ชลบุรี,Chonburi,E,ชลบุรี,Chonburi,TH-20,4508,1636000,363,277
+ชุมพร,Chumphon,S,ชุมพร,Chumphon,TH-86,5998,508000,84,290
+กาฬสินธุ์,Kalasin,NE,กาฬสินธุ์,Kalasin,TH-46,6936,962000,139,2254
+กำแพงเพชร,Kamphaeng Phet,N,กำแพงเพชร,Kamphaeng Phet,TH-62,8512,701000,82,2640
+กาญจนบุรี,Kanchanaburi,C,กาญจนบุรี,Kanchanaburi,TH-71,19385,896000,46,2443
+ขอนแก่น,Khon Kaen,NE,ขอนแก่น,Khon Kaen,TH-40,10659,1772000,166,2633
+กระบี่,Krabi,S,กระบี่,Krabi,TH-81,5323,484000,91,283
+ลำปาง,Lampang,N,ลำปาง,Lampang,TH-52,12488,704000,56,1621
+ลำพูน,Lamphun,N,ลำพูน,Lamphun,TH-51,4478,397000,89,1162
+เลย,Loei,NE,เลย,Loei,TH-42,10500,632000,60,1993
+ลพบุรี,Lopburi,C,ลพบุรี,Lopburi,TH-16,6493,725000,111,645
+แม่ฮ่องสอน,Mae Hong Son,N,แม่ฮ่องสอน,Mae Hong Son,TH-58,12765,288000,23,2499
+มหาสารคาม,Maha Sarakham,NE,มหาสารคาม,Maha Sarakham,TH-44,5607,930000,165,2143
+มุกดาหาร,Mukdahan,NE,มุกดาหาร,Mukdahan,TH-49,4126,351000,85,1502
+นครนายก,Nakhon Nayok,C,นครนายก,Nakhon Nayok,TH-26,2141,260000,121,171
+นครปฐม,Nakhon Pathom,C,นครปฐม,Mueang Nakhon Pathom district,TH-73,2142,926000,432,204
+นครพนม,Nakhon Phanom,NE,นครพนม,Nakhon Phanom,TH-48,5637,711000,125,1510
+นครราชสีมา,Nakhon Ratchasima,NE,นครราชสีมา,Nakhon Ratchasima,TH-30,20736,2620000,126,5877
+นครสวรรค์,Nakhon Sawan,N,นครสวรรค์,Nakhon Sawan,TH-60,9526,1014000,106,1404
+นครศรีธรรมราช,Nakhon Si Thammarat,S,นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,9885,1535000,154,934
+น่าน,Nan,N,น่าน,Nan (town),TH-55,12130,471000,39,1975
+นราธิวาส,Narathiwat,S,นราธิวาส,Narathiwat,TH-96,4491,824000,183,173
+หนองบัวลำภู,Nong Bua Lamphu,NE,หนองบัวลำภู,Nong Bua Lam Phu,TH-39,4099,504000,123,618
+หนองคาย,Nong Khai,NE,หนองคาย,Nong Khai,TH-43,3275,512000,156,937
+นนทบุรี,Nonthaburi,C,นนทบุรี,Nonthaburi,TH-12,637,1318000,2069,103
+ปทุมธานี,Pathum Thani,C,ปทุมธานี,Pathum Thani,TH-13,1520,1236000,813,119
+ปัตตานี,Pattani,S,ปัตตานี,"Pattani, Thailand",TH-94,1977,741000,375,107
+พังงา,Phang Nga,S,พังงา,Phang Nga,TH-82,5495,266000,49,435
+พัทลุง,Phatthalung,S,พัทลุง,Phatthalung,TH-93,3861,519000,135,368
+พะเยา,Phayao,N,พะเยา,Phayao,TH-56,6189,455000,74,1511
+เพชรบูรณ์,Phetchabun,N,เพชรบูรณ์,Phetchabun,TH-67,12340,961000,75,3638
+เพชรบุรี,Phetchaburi,C,เพชรบุรี,Phetchaburi,TH-76,6172,484100,76,717
+พิจิตร,Phichit,N,พิจิตร,Phichit,TH-66,4319,517000,120,922
+พิษณุโลก,Phitsanulok,N,พิษณุโลก,Phitsanulok,TH-65,10589,839000,78,1398
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,C,พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya (city),TH-14,2548,823000,323,332
+แพร่,Phrae,N,แพร่,Phrae,TH-54,6483,422000,65,1897
+ภูเก็ต,Phuket,S,ภูเก็ต,Phuket City,TH-83,547,430000,786,57
+ปราจีนบุรี,Prachinburi,C,ปราจีนบุรี,Prachinburi,TH-25,5026,501000,100,816
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,E,ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,6414,552000,87,385
+ระนอง,Ranong,S,ระนอง,Ranong,TH-85,3230,193000,59,289
+ราชบุรี,Ratchaburi,C,ราชบุรี,Ratchaburi,TH-70,5189,864000,167,1082
+ระยอง,Rayong,E,ระยอง,Rayong,TH-21,3666,782000,213,117
+ร้อยเอ็ด,Roi Et,NE,ร้อยเอ็ด,Roi Et,TH-45,7873,1276000,162,1801
+สระแก้ว,Sa Kaeo,E,สระแก้ว,Sa Kaeo,TH-27,6831,562000,80,321
+สกลนคร,Sakon Nakhon,NE,สกลนคร,Sakon Nakhon,TH-47,9580,1138000,118,1644
+สมุทรปราการ,Samut Prakan,E,สมุทรปราการ,Mueang Samut Prakan,TH-11,947,1381000,1458,37
+สมุทรสาคร,Samut Sakhon,C,สมุทรสาคร,Mueang Samut Sakhon,TH-74,866,591000,682,127
+สมุทรสงคราม,Samut Songkhram,C,สมุทรสงคราม,Samut Songkhram,TH-75,414,187000,452,82
+สระบุรี,Saraburi,C,สระบุรี,Saraburi,TH-19,3499,639000,182,421
+สตูล,Satun,S,สตูล,Satun,TH-91,3019,325000,108,131
+สิงห์บุรี,Sing Buri,N,สิงห์บุรี,Sing Buri,TH-17,817,200000,245,194
+ศรีสะเกษ,Sisaket,NE,ศรีสะเกษ,Sisaket,TH-33,8936,1442000,161,2881
+สงขลา,Songkhla,S,สงขลา,Songkhla,TH-90,7741,1431000,185,656
+สุโขทัย,Sukhothai,N,สุโขทัย,Sukhothai Thani,TH-64,6671,573000,86,1746
+สุพรรณบุรี,Suphan Buri,N,สุพรรณบุรี,Suphan Buri,TH-72,5410,822000,152,1512
+สุราษฎร์ธานี,Surat Thani,S,สุราษฎร์ธานี,Surat Thani,TH-84,13079,1077000,81,833
+สุรินทร์,Surin,NE,สุรินทร์,"Surin, Thailand",TH-32,8854,1360000,153,2003
+ตาก,Tak,N,ตาก,Tak (town),TH-63,17303,699000,40,3121
+ตรัง,Trang,S,ตรัง,"Trang, Thailand",TH-92,4726,635000,134,328
+ตราด,Trat,E,ตราด,Trat,TH-23,2866,227000,77,198
+อุบลราชธานี,Ubon Ratchathani,NE,อุบลราชธานี,Mueang Ubon Ratchathani District,TH-34,15626,1868000,119,2641
+อุดรธานี,Udon Thani,NE,อุดรธานี,Udon Thani,TH-41,11072,1552000,140,3800
+อุทัยธานี,Uthai Thani,N,อุทัยธานี,Uthai Thani,TH-61,6647,320000,48,1521
+อุตรดิตถ์,Uttaradit,N,อุตรดิตถ์,Uttaradit,TH-53,7906,436000,55,1670
+ยะลา,Yala,S,ยะลา,"Yala, Thailand",TH-95,4476,553000,124,357
+ยโสธร,Yasothon,NE,ยโสธร,Yasothon,TH-35,4131,525000,127,1096
