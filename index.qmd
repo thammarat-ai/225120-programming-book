@@ -68,8 +68,9 @@ lang: th
 | **W7** | ศ 18 ธ.ค. 69 | ทบทวนสอบกลางภาค (Mid-term Review) | ✅ [เปิดบท](chapters/w07-midterm-review.ipynb) |
 | **W8** | ศ 8 ม.ค. 70 | คำสั่งเงื่อนไข (if/elif/else · Conditional Statements) | ✅ [เปิดบท](chapters/w08-conditional.ipynb) |
 | **W9** | ศ 15 ม.ค. 70 | วงซ้ำ (Loops · for / while) | ✅ [เปิดบท](chapters/w09-loops.ipynb) |
+| **W10** | ศ 22 ม.ค. 70 | โครงสร้างข้อมูล (Data Structures · list/tuple/dict/set) | ✅ [เปิดบท](chapters/w10-data-structures.ipynb) |
 
-> 📌 บทที่ 10–15 จะเพิ่มตามลำดับคาบเรียนจริง และบทที่ 10–11 (โครงสร้างข้อมูล · ฟังก์ชัน)
+> 📌 บทที่ 11–15 จะเพิ่มตามลำดับคาบเรียนจริง และบทที่ 11–13 (ฟังก์ชัน · ไฟล์+Pandas · NumPy+Raster)
 > มีร่างเตรียมไว้แล้วแต่ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
 
 ### แล็บประจำสัปดาห์
@@ -85,6 +86,7 @@ lang: th
 | **W7** | สอบกลางภาคออนไลน์ใน UP LMS (MCQ 10 ข้อ × 2.5 = 25 คะแนน) — ไม่มีแล็บ | — |
 | **W8** | LULC classifier — จำแนกจังหวัดเป็น rice-belt / rice-near / other ด้วย `if/elif/else` | `w08_<รหัสนิสิต>.py` + ตัวอย่าง output 3 ชุด |
 | **W9** | Top-3 จังหวัด — วนรับ 5 จังหวัดด้วย `for` → กรอง → `sort` → พิมพ์ 3 อันดับด้วย `enumerate` | `w09_<รหัสนิสิต>.py` + ตัวอย่าง input/output |
+| **W10** | Province manager — list of dict · คำนวณ density · filter/sort · หาภาคที่พบมากสุด (Counter) | `w10_<รหัสนิสิต>.py` + ตัวอย่าง input/output |
 
 ## ผลการเรียนรู้ระดับรายวิชา (CLO)
 

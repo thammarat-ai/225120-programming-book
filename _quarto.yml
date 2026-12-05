@@ -38,6 +38,7 @@ book:
     - chapters/w07-midterm-review.ipynb
     - chapters/w08-conditional.ipynb
     - chapters/w09-loops.ipynb
+    - chapters/w10-data-structures.ipynb
 
 execute:
   ipynb: true
