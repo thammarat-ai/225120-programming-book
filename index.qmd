@@ -71,8 +71,8 @@ lang: th
 | **W10** | ศ 22 ม.ค. 70 | โครงสร้างข้อมูล (Data Structures · list/tuple/dict/set) | ✅ [เปิดบท](chapters/w10-data-structures.ipynb) |
 | **W11** | ศ 29 ม.ค. 70 | ฟังก์ชันและคลาส (Functions & Classes · def/return · scope · lambda · class · inheritance) | ✅ [เปิดบท](chapters/w11-functions-classes.ipynb) |
 
-> 📌 บทที่ 12–15 จะเพิ่มตามลำดับคาบเรียนจริง (ไฟล์+Pandas · NumPy+Raster · การทำงานกับ GeoJSON · โครงการปลายทาง)
-> บทที่ 11 เผยแพร่แล้ว ส่วนบทที่ 12–15 มีร่างเตรียมไว้แต่ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
+> 📌 บทที่ 12–15 จะเพิ่มตามลำดับคาบเรียนจริง (ไฟล์+Pandas · NumPy+Raster · GeoPandas เชิงพื้นที่ · โครงการปลายทาง BYOP)
+> บทที่ 11 เผยแพร่แล้ว · บทที่ 12–15 ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
 
 ### แล็บประจำสัปดาห์
 
