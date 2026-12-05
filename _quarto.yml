@@ -39,6 +39,7 @@ book:
     - chapters/w08-conditional.ipynb
     - chapters/w09-loops.ipynb
     - chapters/w10-data-structures.ipynb
+    - chapters/w11-functions-classes.ipynb
 
 execute:
   ipynb: true
