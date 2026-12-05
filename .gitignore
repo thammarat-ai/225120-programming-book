@@ -15,8 +15,12 @@ __pycache__/
 ~$*.ipynb
 *.nbconvert.ipynb
 
-# ---- ชั่วคราวระหว่างทำงาน ----
+# ---- ชั่วคราวระหว่างทำงาน / Artifacts จากการรัน notebook ----
 .work/
+chapters/*.txt
+chapters/*.csv
+chapters/*.json
+chapters/*.xlsx
 
 # ---- Python ----
 .venv/

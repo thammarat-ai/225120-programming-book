@@ -40,6 +40,7 @@ book:
     - chapters/w09-loops.ipynb
     - chapters/w10-data-structures.ipynb
     - chapters/w11-functions-classes.ipynb
+    - chapters/w12-files-pandas.ipynb
 
 execute:
   ipynb: true
