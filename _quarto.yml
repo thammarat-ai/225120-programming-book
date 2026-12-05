@@ -41,6 +41,7 @@ book:
     - chapters/w10-data-structures.ipynb
     - chapters/w11-functions-classes.ipynb
     - chapters/w12-files-pandas.ipynb
+    - chapters/w13-numpy-raster.ipynb
 
 execute:
   ipynb: true
