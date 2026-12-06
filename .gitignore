@@ -21,6 +21,8 @@ chapters/*.txt
 chapters/*.csv
 chapters/*.json
 chapters/*.xlsx
+chapters/*.geojson
+chapters/map.png
 
 # ---- Python ----
 .venv/
