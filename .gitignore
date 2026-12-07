@@ -23,6 +23,10 @@ chapters/*.json
 chapters/*.xlsx
 chapters/*.geojson
 chapters/map.png
+chapters/lulc_*.png
+chapters/bar_*.png
+chapters/lulc_stats_*.csv
+chapters/report.md
 
 # ---- Python ----
 .venv/

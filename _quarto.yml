@@ -43,6 +43,7 @@ book:
     - chapters/w12-files-pandas.ipynb
     - chapters/w13-numpy-raster.ipynb
     - chapters/w14-geopandas.ipynb
+    - chapters/w15-byop-lulc.ipynb
 
 execute:
   ipynb: true

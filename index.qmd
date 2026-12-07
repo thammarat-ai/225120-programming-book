@@ -73,9 +73,10 @@ lang: th
 | **W12** | ศ 5 ก.พ. 70 | ไฟล์และแพนด้า (Files & Pandas · open/with · CSV · DataFrame · groupby · merge) | ✅ [เปิดบท](chapters/w12-files-pandas.ipynb) |
 | **W13** | ศ 12 ก.พ. 70 | NumPy และข้อมูลแบบแรสเตอร์ (NumPy + Raster · ndarray · vectorization · broadcasting · mask) | ✅ [เปิดบท](chapters/w13-numpy-raster.ipynb) |
 | **W14** | ศ 19 ก.พ. 70 | การเขียนโปรแกรมเชิงภูมิสารสนเทศ (GeoPandas · GeoDataFrame · CRS · reproject · sjoin · buffer) | ✅ [เปิดบท](chapters/w14-geopandas.ipynb) |
+| **W15** | ศ 26 ก.พ. 70 | โครงการปลายทาง BYOP — LULC Analyzer (pipeline 5 ส่วน · rule-based classifier · zonal stats · รายงาน · pitch) | ✅ [เปิดบท](chapters/w15-byop-lulc.ipynb) |
 
-> 📌 บทที่ 15 จะเพิ่มตามคาบเรียนจริง (โครงการปลายทาง BYOP — LULC Analyzer)
-> บทที่ 11–14 เผยแพร่แล้ว · บทที่ 15 ยังไม่เผยแพร่จนกว่าจะถึงสัปดาห์นั้น
+> 📌 บทที่ 1–15 เผยแพร่ครบแล้ว · บทที่ 15 เป็นคาบสุดท้าย (ศ 26 ก.พ. 70)
+> เป็นโครงการปลายทาง — นิสิตเลือกจังหวัดของตัวเองแล้วรัน pipeline ชุดเดียวกัน
 
 ### แล็บประจำสัปดาห์
 
@@ -95,6 +96,7 @@ lang: th
 | **W12** | Province DataFrame — `read_csv` · `paddy_density` · `groupby` · filter/sort · `merge` · save `result.csv` · **Lab Exam 10 คะแนน** | `w12_<รหัสนิสิต>.py` + ภาพ `df.head()` |
 | **W13** | DEM analyzer — สร้าง ndarray 100×100 · คำนวณ slope แบบ vectorized · นับเซลล์ slope > 0.30 · คำนวณ NDVI · save `result.csv` | `w13_<รหัสนิสิต>.py` + ตัวอย่าง output + ภาพ slope |
 | **W14** | พะเยา + buffer 10 กม. — อ่าน GeoJSON · **reproject EPSG:32647** · คำนวณ `area_km2` · buffer · พล็อต 3 ชั้น · save `map.png` + `result.geojson` | `w14_<รหัสนิสิต>.py` + `map.png` |
+| **W15** | โครงการปลายทาง BYOP — LULC Analyzer ของจังหวัดตัวเอง (pipeline 5 ส่วน · rule-based 4 คลาส · zonal stats · แผนที่ + กราฟ · รายงาน 1 หน้า · pitch 5 สไลด์) | 7 ไฟล์: `lulc_<จังหวัด>.py` + `lulc_stats_<จังหวัด>.csv` + `lulc_map_<จังหวัด>.png` + `bar_<จังหวัด>.png` + `lulc_map_phayao.png` + `report.md` + `pitch_<จังหวัด>.pdf` |
 
 ## ผลการเรียนรู้ระดับรายวิชา (CLO)
 
@@ -111,6 +113,7 @@ Curriculum Mapping ใน มคอ.2 (หลักสูตรปรับป�
 
 - **กำหนดส่งงาน:** ส่งผ่าน UP LMS ภายใน **วันจันทร์ถัดจากคาบศุกร์** เวลา 23:59 น.
   (คาบเรียนทุกศุกร์ 08:00–12:00 ที่ ICT1103 → ส่งไม่เกินวันจันทร์ถัดมา) · ส่งช้าลด 10% ต่อวัน
+  · **ยกเว้น W15 (โครงการปลายทาง):** ส่งภายในคาบสุดท้าย **ศ 26 ก.พ. 70** เพราะงานต้องเสร็จก่อนสอบปลายภาค 1 มี.ค. 70
 - **ภาษาไทยทั้งหมด** ยกเว้นไวยากรณ์ Python และศัพท์เทคนิคมาตรฐาน
 - ตัวอย่างส่วนใหญ่ใช้ข้อมูลภาคเหนือ: พะเยา เชียงใหม่ เชียงราย ลำปาง แพร่ น่าน
   (บางบทเพิ่มจังหวัดภาคอื่น เพื่อให้ครอบคลุมทุกกรณี เช่น ระดับ HIGH/MEDIUM/LOW ในบทที่ 11)
